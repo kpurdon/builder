@@ -1,5 +1,5 @@
 # PR descriptions
 
-- Open with a plain sentence that says what changes and why, based on the final diff.
-- Link relevant issues and prerequisite PRs.
-- Put before/after examples for API or visual UI changes and any other [evidence that helps review](../../../references/quality.md#presenting-validation-evidence) in a collapsed **Evidence** section.
+- Explain why the change is needed and what should be different afterward. Include a tradeoff or example when it helps someone understand the choice.
+- Always link the associated Linear issue so Linear and GitHub can track the work together. Link a prerequisite PR when the dependency matters.
+- Let the diff, CI, and Seer carry routine implementation and correctness details.
